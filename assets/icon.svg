@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#231a45"/>
+      <stop offset="1" stop-color="#08070f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.32" r="0.55">
+      <stop offset="0" stop-color="#8b5cff" stop-opacity="0.75"/>
+      <stop offset="0.55" stop-color="#5b3bd1" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a2a7a"/>
+      <stop offset="0.5" stop-color="#2a1d5c"/>
+      <stop offset="1" stop-color="#14233f"/>
+    </linearGradient>
+    <linearGradient id="bars" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff5ea8"/>
+      <stop offset="0.5" stop-color="#a26bff"/>
+      <stop offset="1" stop-color="#4cc9ff"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <clipPath id="tile"><rect x="100" y="100" width="824" height="824" rx="185"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="100" y="100" width="824" height="824" fill="url(#bg)"/>
+    <rect x="100" y="100" width="824" height="824" fill="url(#glow)"/>
+    <rect x="200" y="250" width="624" height="520" rx="44" fill="url(#screen)" stroke="#ffffff" stroke-opacity="0.14" stroke-width="4"/>
+    <ellipse cx="512" cy="390" rx="200" ry="60" fill="#a26bff" opacity="0.55" filter="url(#blur)"/>
+    <path d="M352 250 Q376 250 376 274 L376 318 Q376 372 430 372 L594 372 Q648 372 648 318 L648 274 Q648 250 672 250 Z" fill="#000"/>
+    <g fill="url(#bars)">
+      <rect x="440" y="294" width="16" height="44" rx="8"/>
+      <rect x="470" y="282" width="16" height="68" rx="8"/>
+      <rect x="500" y="300" width="16" height="32" rx="8"/>
+      <rect x="530" y="276" width="16" height="80" rx="8"/>
+      <rect x="560" y="290" width="16" height="52" rx="8"/>
+    </g>
+    <g fill="#ffffff" fill-opacity="0.10">
+      <rect x="270" y="470" width="136" height="136" rx="28"/>
+      <rect x="444" y="470" width="136" height="136" rx="28"/>
+      <rect x="618" y="470" width="136" height="136" rx="28"/>
+      <rect x="270" y="646" width="484" height="22" rx="11"/>
+    </g>
+    <rect x="270" y="646" width="290" height="22" rx="11" fill="url(#bars)" opacity="0.9"/>
+  </g>
+  <rect x="102" y="102" width="820" height="820" rx="183" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="4"/>
+</svg>

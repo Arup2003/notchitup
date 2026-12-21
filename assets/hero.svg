@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c0a18"/>
+      <stop offset="1" stop-color="#07060c"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="0.5" cy="0.25" r="0.5">
+      <stop offset="0" stop-color="#7c4dff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7c4dff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b2580"/>
+      <stop offset="0.45" stop-color="#5a2a86"/>
+      <stop offset="1" stop-color="#123b66"/>
+    </linearGradient>
+    <radialGradient id="blob1" cx="0.2" cy="0.8" r="0.5">
+      <stop offset="0" stop-color="#ff5ea8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff5ea8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob2" cx="0.85" cy="0.35" r="0.45">
+      <stop offset="0" stop-color="#4cc9ff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#4cc9ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff5ea8"/>
+      <stop offset="0.5" stop-color="#a26bff"/>
+      <stop offset="1" stop-color="#4cc9ff"/>
+    </linearGradient>
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff7ab8"/>
+      <stop offset="0.5" stop-color="#8b5cff"/>
+      <stop offset="1" stop-color="#2d8cff"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c9b8ff"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.7" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="fadeMask"><rect x="0" y="0" width="1280" height="470" fill="url(#fade)"/></mask>
+    <clipPath id="screen"><rect x="196" y="56" width="888" height="420" rx="14"/></clipPath>
+    <clipPath id="artClip"><rect x="372" y="110" width="116" height="116" rx="22"/></clipPath>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#g1)"/>
+
+  <!-- Laptop screen -->
+  <g mask="url(#fadeMask)">
+    <rect x="180" y="40" width="920" height="460" rx="28" fill="#0d0d13" stroke="#3a3a48" stroke-width="2"/>
+    <g clip-path="url(#screen)">
+      <rect x="196" y="56" width="888" height="420" fill="url(#wall)"/>
+      <rect x="196" y="56" width="888" height="420" fill="url(#blob1)"/>
+      <rect x="196" y="56" width="888" height="420" fill="url(#blob2)"/>
+      <rect x="196" y="56" width="888" height="26" fill="#000" fill-opacity="0.28"/>
+      <g fill="#fff" fill-opacity="0.55">
+        <rect x="216" y="65" width="34" height="8" rx="4"/>
+        <rect x="262" y="65" width="26" height="8" rx="4"/>
+        <rect x="300" y="65" width="26" height="8" rx="4"/>
+        <rect x="986" y="65" width="16" height="8" rx="4"/>
+        <rect x="1012" y="65" width="16" height="8" rx="4"/>
+        <rect x="1038" y="65" width="30" height="8" rx="4"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Open shelf -->
+  <path d="M322 56 Q340 56 340 74 L340 232 Q340 270 378 270 L902 270 Q940 270 940 232 L940 74 Q940 56 958 56 Z" fill="#000"/>
+  <path d="M340 120 L340 232 Q340 270 378 270 L902 270 Q940 270 940 232 L940 120" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+  <circle cx="640" cy="70" r="5" fill="#15151c" stroke="#2a2a36"/>
+
+  <!-- Tabs -->
+  <g>
+    <rect x="372" y="64" width="34" height="24" rx="12" fill="#ffffff" fill-opacity="0.16"/>
+    <path d="M382 80 L382 74 L389 69 L396 74 L396 80 Z" fill="#fff"/>
+    <rect x="418" y="70" width="14" height="11" rx="3" fill="#fff" fill-opacity="0.55"/>
+    <rect x="446" y="68" width="12" height="15" rx="3" fill="#fff" fill-opacity="0.55"/>
+    <rect x="472" y="68" width="12" height="15" rx="2" fill="none" stroke="#fff" stroke-opacity="0.55" stroke-width="2"/>
+  </g>
+  <text x="908" y="82" text-anchor="end" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#fff" fill-opacity="0.85">9:41</text>
+
+  <!-- Album art -->
+  <g clip-path="url(#artClip)">
+    <rect x="372" y="110" width="116" height="116" fill="url(#art)"/>
+    <circle cx="460" cy="130" r="40" fill="#fff" fill-opacity="0.18"/>
+    <circle cx="395" cy="215" r="48" fill="#1b0b40" fill-opacity="0.35"/>
+  </g>
+
+  <!-- Track -->
+  <text x="512" y="146" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#fff">Midnight Drive</text>
+  <text x="512" y="174" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#a1a1b5">Neon Coast</text>
+  <rect x="512" y="196" width="300" height="6" rx="3" fill="#fff" fill-opacity="0.16"/>
+  <rect x="512" y="196" width="176" height="6" rx="3" fill="url(#accent)"/>
+  <circle cx="688" cy="199" r="7" fill="#fff"/>
+  <text x="512" y="224" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8a8aa0">1:42</text>
+  <text x="812" y="224" text-anchor="end" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8a8aa0">3:58</text>
+
+  <!-- Equalizer -->
+  <g fill="url(#accent)">
+    <rect x="852" y="122" width="7" height="26" rx="3.5"/>
+    <rect x="864" y="114" width="7" height="42" rx="3.5"/>
+    <rect x="876" y="126" width="7" height="18" rx="3.5"/>
+    <rect x="888" y="110" width="7" height="50" rx="3.5"/>
+    <rect x="900" y="120" width="7" height="30" rx="3.5"/>
+  </g>
+
+  <!-- Controls -->
+  <g fill="#fff">
+    <path d="M850 198 L862 190 L862 206 Z M846 190 L850 190 L850 206 L846 206 Z" fill-opacity="0.8"/>
+    <rect x="872" y="189" width="5" height="18" rx="1.5"/>
+    <rect x="881" y="189" width="5" height="18" rx="1.5"/>
+    <path d="M908 198 L896 190 L896 206 Z M912 190 L916 190 L916 206 L912 206 Z" fill-opacity="0.8"/>
+  </g>
+
+  <!-- Title -->
+  <text x="640" y="566" text-anchor="middle" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="80" font-weight="800" letter-spacing="-2" fill="url(#title)">Notchitup</text>
+  <text x="640" y="612" text-anchor="middle" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#a6a6bd">Music, files, clipboard and notes, right in your MacBook's notch.</text>
+
+  <!-- Feature pills -->
+  <g font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#e4e0ff" text-anchor="middle">
+    <rect x="336" y="642" width="140" height="36" rx="18" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="406" y="666">Now playing</text>
+    <rect x="490" y="642" width="124" height="36" rx="18" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="552" y="666">File shelf</text>
+    <rect x="628" y="642" width="170" height="36" rx="18" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="713" y="666">Clipboard history</text>
+    <rect x="812" y="642" width="134" height="36" rx="18" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="879" y="666">Quick notes</text>
+  </g>
+</svg>

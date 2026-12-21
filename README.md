@@ -1,80 +1,118 @@
-# Notchitup
+<h1 align="center">
+  <br>
+  <img src="assets/icon.svg" alt="Notchitup" width="150">
+  <br>
+  Notchitup
+  <br>
+</h1>
 
-**Turn your MacBook's notch into a shelf for music, files, clipboard history and quick notes.**
+<p align="center"><b>Music, files, clipboard and notes, right in your MacBook's notch.</b></p>
 
-Move the pointer up to the notch and it opens into a glass shelf. Move away and it closes back into the notch. Notchitup lives in the menu bar and has no Dock icon or windows.
+<p align="center">
+  <a href="https://github.com/Arup2003/notchitup/releases/latest"><img src="https://img.shields.io/github/v/release/Arup2003/notchitup?style=flat&color=8b5cff&label=release" alt="Latest release"></a>
+  <a href="https://github.com/Arup2003/notchitup/releases"><img src="https://img.shields.io/github/downloads/Arup2003/notchitup/total?style=flat&color=ff5ea8&label=downloads" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/macOS-14%2B-4cc9ff?style=flat" alt="macOS 14 or later">
+  <img src="https://img.shields.io/badge/Apple%20silicon-arm64-555?style=flat" alt="Apple silicon">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-555?style=flat" alt="MIT License"></a>
+</p>
 
-[![Latest release](https://img.shields.io/github/v/release/Arup2003/notchitup?label=download)](https://github.com/Arup2003/notchitup/releases/latest)
-![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black)
-![Apple Silicon](https://img.shields.io/badge/Apple%20Silicon-arm64-black)
-[![MIT License](https://img.shields.io/badge/license-MIT-black)](LICENSE)
+<p align="center">
+  <img src="assets/hero.svg" alt="The Notchitup shelf open below a MacBook's notch, playing a song" width="100%">
+</p>
+
+Say hello to **Notchitup**, which turns the notch on your MacBook into something useful. Move the pointer up to the notch and it opens into a glass shelf: control the song that's playing, keep files close at hand, paste something you copied earlier or jot down a quick note. Move away and it slips back into the notch.
+
+Notchitup lives quietly in your menu bar, with no Dock icon and no windows to manage.
 
 ---
 
-## Features
+## ✨ Features
 
 | | |
 |---|---|
-| **Now playing** | Shows the song from any music app, with artwork, play/pause, skip and a progress bar you can drag. Animated bars appear in the closed notch while music plays. |
-| **Home** | A greeting with the current time, which changes with the time of day. |
-| **File shelf** | Drop files on the notch to hold them for later, then drag them out wherever you need them. Files are never copied or moved: the shelf only remembers where they are. |
-| **Clipboard history** | Your last 20 copies (text, images and files), with formatting kept. Click one to paste it into the app you're using. |
-| **Quick notes** | A scratchpad that's always one hover away, with the standard editing shortcuts. |
+| 🎧 **Now playing** | Artwork, play/pause, skip and a progress bar you can drag, for whatever is playing on your Mac. Animated bars appear in the closed notch while music plays. |
+| 🏠 **Home** | A greeting and the time, which change through the day. |
+| 📂 **File shelf** | Drop files onto the notch to hold them, then drag them out wherever you need them. Nothing is copied or moved. |
+| 📋 **Clipboard history** | Your last 20 copies (text, images and files), with formatting kept. Click one to paste it straight into the app you're using. |
+| 📝 **Quick notes** | A scratchpad that's always one hover away. |
 
-### Privacy
+### 🔒 Private by design
 
-- Clipboard history and notes are **kept in memory only**. They're never written to disk and are cleared when you quit.
+- Clipboard history and notes are **kept in memory only**. They're never saved to disk and are gone when you quit.
 - Copies that password managers mark as secret are **never recorded**.
-- Notchitup works out where the pointer is without the Input Monitoring permission.
+- No Input Monitoring permission, no network access, no analytics.
 
 ---
 
-## Download
+## 📦 Installation
 
-**[Download the latest release →](https://github.com/Arup2003/notchitup/releases/latest)**
+**Requirements**
+- macOS **14 Sonoma** or later
+- A Mac with **Apple silicon** (M1 or later)
+- A MacBook with a notch works best. On other Macs the shelf sits at the top centre of the main display.
 
-| Version | Date | Download |
-|---|---|---|
-| 0.1.0 | 21 December 2026 | [Notchitup-0.1.0.zip](https://github.com/Arup2003/notchitup/releases/download/v0.1.0/Notchitup-0.1.0.zip) |
+### Download
 
-### Requirements
+<a href="https://github.com/Arup2003/notchitup/releases/latest/download/Notchitup.dmg"><img src="assets/download.svg" alt="Download Notchitup for macOS" width="230"></a>
 
-- A Mac with Apple silicon (M1 or later)
-- macOS 14 Sonoma or later
-- A MacBook with a notch. On other Macs the shelf appears at the top centre of the main display.
+Open `Notchitup.dmg` and drag **Notchitup** into the **Applications** folder.
 
-### Install
+> [!IMPORTANT]
+> Notchitup isn't signed with an Apple Developer ID yet, so the first time you open it macOS will say it can't verify the app. This is expected. Use either method below. You only need to do it once.
 
-1. Download the zip and double-click it to unzip it.
-2. Move **Notchitup.app** to your **Applications** folder.
-3. Right-click **Notchitup.app** and choose **Open**, then click **Open** again.
+#### Option 1: Terminal (quickest)
 
-> **Why step 3?** Notchitup isn't signed with an Apple developer certificate yet, so the first time you open it macOS says it can't check the app for malware. You only need to right-click it once. If macOS still won't open it, go to **System Settings → Privacy & Security** and click **Open Anyway**.
+After moving Notchitup to Applications, run:
+
+```bash
+xattr -dr com.apple.quarantine /Applications/Notchitup.app
+```
+
+Then open the app normally.
+
+#### Option 2: System Settings
+
+1. Open Notchitup. When macOS shows the warning, click **Done**.
+2. Go to **System Settings → Privacy & Security**.
+3. Scroll down and click **Open Anyway** next to the Notchitup message, then confirm.
 
 ### One-click paste (optional)
 
-To paste a clipboard history item with one click, Notchitup needs to press ⌘V for you. Open the clipboard tab and follow the prompt, or turn on Notchitup under **System Settings → Privacy & Security → Accessibility**. Without it, clicking an item copies it so you can paste it yourself.
+To paste a clipboard item with one click, Notchitup needs to press ⌘V for you. Open the clipboard tab and follow the prompt, or turn on Notchitup in **System Settings → Privacy & Security → Accessibility**. Without it, clicking an item copies it so you can paste it yourself.
 
 ---
 
-## Usage
+## 🚀 Usage
 
-| Action | How |
+| To | Do this |
 |---|---|
 | Open the shelf | Move the pointer to the notch |
-| Close the shelf | Move the pointer away, or press **Esc** |
+| Close it | Move the pointer away, or press **Esc** |
 | Switch tabs | Click the icons beside the notch |
 | Hold files | Drag files onto the notch |
 | Paste from history | Open the clipboard tab and click an item |
-| Quit | Click the laptop icon in the menu bar and choose **Quit Notchitup** |
+| Quit | Click the laptop icon in the menu bar → **Quit Notchitup** |
 
 ---
 
-## Building from source
+## 📋 Roadmap
 
-You'll need Xcode 16 or later, or its Command Line Tools.
+- [x] Now playing with artwork and controls 🎧
+- [x] File shelf 📂
+- [x] Clipboard history with one-click paste 📋
+- [x] Quick notes 📝
+- [ ] Settings window ⚙️
+- [ ] Launch at login 🔁
+- [ ] Notes that are kept between launches 💾
+- [ ] Intel Mac support 💻
 
-```sh
+---
+
+## 🛠️ Building from source
+
+You'll need Xcode 16 or later (or its Command Line Tools).
+
+```bash
 git clone https://github.com/Arup2003/notchitup.git
 cd notchitup
 make run
@@ -82,27 +120,43 @@ make run
 
 | Command | What it does |
 |---|---|
-| `make app` | Builds `Notchitup.app` (debug build) |
+| `make app` | Builds `Notchitup.app` (debug) |
 | `make run` | Builds and opens the app |
-| `make zip` | Builds an optimized app and zips it to `.build/Notchitup-<version>.zip` |
-| `make release` | Builds the zip, pushes and publishes a GitHub release (maintainers only) |
+| `make zip` | Optimized build, zipped to `.build/Notchitup.zip` |
+| `make dmg` | Optimized build as a disk image, `.build/Notchitup.dmg` |
+| `make release` | Builds both, pushes and publishes a GitHub release (maintainers) |
 
 ### Publishing a release
 
-1. Raise `CFBundleShortVersionString` in `Info.plist` (for example `0.1.0` → `0.2.0`).
-2. Add the new version to the **Download** table above and commit both changes.
-3. Run `make release`. This needs the [GitHub CLI](https://cli.github.com) signed in with write access to the repo.
+1. Raise `CFBundleShortVersionString` (and `CFBundleVersion`) in `Info.plist` and commit.
+2. Optionally write release notes to `.build/release-notes.md`; otherwise they're generated from commits.
+3. Run `make release`. It needs the [GitHub CLI](https://cli.github.com) signed in with write access.
+
+The download button always points to the latest release, so the README doesn't need updating.
 
 ---
 
-## How it works
+## 🧩 How it works
 
-Notchitup is a SwiftUI and AppKit app built with Swift Package Manager. Now-playing information comes from [MediaRemoteAdapter](https://github.com/ungive/mediaremote-adapter), which is included in `Vendor/` and reads the system's private MediaRemote interface. Because that interface is undocumented, a future macOS update could break the music features until the adapter is updated.
+Notchitup is a SwiftUI and AppKit app built with Swift Package Manager. Now-playing information comes from [MediaRemoteAdapter](https://github.com/ungive/mediaremote-adapter), bundled in `Vendor/`, which reads the system's private MediaRemote interface. Because that interface is undocumented, a future macOS update could interrupt the music features until the adapter catches up.
 
-## Acknowledgements
+```
+notchitup/
+├── Sources/Notchitup/   App code
+├── Vendor/              MediaRemoteAdapter (BSD 3-Clause)
+├── assets/              Icon and README artwork
+├── Info.plist           App metadata
+└── Makefile             Build, package and release
+```
 
-- [MediaRemoteAdapter](https://github.com/ungive/mediaremote-adapter) by Jonas van den Berg and contributors, used under the BSD 3-Clause License. See `Vendor/MediaRemoteAdapter/LICENSE`.
+## 🤝 Contributing
 
-## License
+Bug reports and ideas are welcome in [Issues](https://github.com/Arup2003/notchitup/issues). To contribute code, fork the repo, make your change on a branch and open a pull request.
+
+## 🙏 Acknowledgements
+
+- [MediaRemoteAdapter](https://github.com/ungive/mediaremote-adapter) by Jonas van den Berg and contributors, for now-playing access on modern macOS.
+
+## 📄 License
 
 Notchitup is released under the [MIT License](LICENSE). The bundled MediaRemoteAdapter keeps its own BSD 3-Clause License.
