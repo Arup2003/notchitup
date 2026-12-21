@@ -25,6 +25,7 @@ enum ShelfTab: CaseIterable {
 }
 
 struct ShelfContent: View {
+    @AppStorage("greetingName") private var greetingName = ""
     @ObservedObject var state: NotchState
     @ObservedObject private var playback: Playback
     @ObservedObject private var shelf: FileShelf
@@ -136,7 +137,8 @@ struct ShelfContent: View {
                     .fontWeight(.medium)
                     .foregroundStyle(.white)
                     .monospacedDigit()
-                Text("\(greeting(at: context.date)), Arup · \(time)")
+                let suffix = greetingName.isEmpty ? "" : ", " + greetingName
+                Text("\(greeting(at: context.date))\(suffix) · \(time)")
                     .foregroundStyle(.white.opacity(0.72))
             }
             .font(.system(size: 24, weight: .light, design: .rounded))

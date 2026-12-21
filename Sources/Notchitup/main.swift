@@ -10,12 +10,31 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         let item = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
         item.button?.image = NSImage(systemSymbolName: "macbook", accessibilityDescription: "Notchitup")
         let menu = NSMenu()
+        menu.addItem(withTitle: "Greeting Name…", action: #selector(editGreetingName), keyEquivalent: "").target = self
+        menu.addItem(.separator())
         menu.addItem(withTitle: "Quit Notchitup", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
         item.menu = menu
         statusItem = item
         NSApp.mainMenu = Self.editMenu()
         configurePanel()
         schedule(interval: Self.fastInterval)
+    }
+
+    @objc private func editGreetingName() {
+        let alert = NSAlert()
+        alert.messageText = "Greeting Name"
+        alert.informativeText = "Leave blank to show the greeting without a name."
+        let field = NSTextField(frame: NSRect(x: 0, y: 0, width: 260, height: 24))
+        field.usesSingleLineMode = true
+        field.stringValue = UserDefaults.standard.string(forKey: "greetingName") ?? ""
+        alert.accessoryView = field
+        alert.addButton(withTitle: "Save")
+        alert.addButton(withTitle: "Cancel")
+        alert.window.initialFirstResponder = field
+        NSApp.activate()
+        guard alert.runModal() == .alertFirstButtonReturn else { return }
+        let name = field.stringValue.trimmingCharacters(in: .whitespacesAndNewlines)
+        UserDefaults.standard.set(name, forKey: "greetingName")
     }
 
     /// A menu bar app shows no menus, but its Edit menu still gives the notes field

@@ -91,6 +91,7 @@ To paste a clipboard item with one click, Notchitup needs to press ⌘V for you.
 | Switch tabs | Click the icons beside the notch |
 | Hold files | Drag files onto the notch |
 | Paste from history | Open the clipboard tab and click an item |
+| Customize the greeting | Click the laptop icon in the menu bar → **Greeting Name…**. Leave it blank to omit the name. |
 | Quit | Click the laptop icon in the menu bar → **Quit Notchitup** |
 
 ---
