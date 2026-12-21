@@ -57,24 +57,7 @@ Notchitup lives quietly in your menu bar, with no Dock icon and no windows to ma
 
 Open `Notchitup.dmg` and drag **Notchitup** into the **Applications** folder.
 
-> [!IMPORTANT]
-> Notchitup isn't signed with an Apple Developer ID yet, so the first time you open it macOS will say it can't verify the app. This is expected. Use either method below. You only need to do it once.
-
-#### Option 1: Terminal (quickest)
-
-After moving Notchitup to Applications, run:
-
-```bash
-xattr -dr com.apple.quarantine /Applications/Notchitup.app
-```
-
-Then open the app normally.
-
-#### Option 2: System Settings
-
-1. Open Notchitup. When macOS shows the warning, click **Done**.
-2. Go to **System Settings → Privacy & Security**.
-3. Scroll down and click **Open Anyway** next to the Notchitup message, then confirm.
+Older unsigned downloads may trigger a verification warning. If macOS cannot verify the app, check for a newer signed and notarized release.
 
 ### One-click paste (optional)
 
@@ -123,11 +106,22 @@ make run
 |---|---|
 | `make app` | Builds `Notchitup.app` (debug) |
 | `make run` | Builds and opens the app |
-| `make zip` | Optimized build, zipped to `.build/Notchitup.zip` |
-| `make dmg` | Optimized build as a disk image, `.build/Notchitup.dmg` |
+| `make zip` | Local test build, zipped to `.build/Notchitup-local.zip` |
+| `make local-dmg` | Local testing only, creates `.build/Notchitup-local.dmg` with an ad hoc signature on the app |
+| `make dmg` | Signs and notarizes the app and disk image, producing `.build/Notchitup.dmg` and a ZIP of the stapled app |
 | `make release` | Builds both, pushes and publishes a GitHub release (maintainers) |
 
 ### Publishing a release
+
+Install a Developer ID Application certificate with its private key. Save Apple notarization credentials in Keychain using the interactive prompt, then set the environment variables below with your certificate name and profile.
+
+```bash
+xcrun notarytool store-credentials Notchitup
+export NOTARY_PROFILE=Notchitup
+export SIGN_IDENTITY="Developer ID Application: Your Name (TEAMID)"
+```
+
+Run `make dmg` to test signing, notarization and Gatekeeper checks without publishing. Standalone `make zip` and `make local-dmg` are for local testing only.
 
 1. Raise `CFBundleShortVersionString` (and `CFBundleVersion`) in `Info.plist` and commit.
 2. Optionally write release notes to `.build/release-notes.md`; otherwise they're generated from commits.
