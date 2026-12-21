@@ -7,6 +7,7 @@ Move the pointer up to the notch and it opens into a glass shelf. Move away and 
 [![Latest release](https://img.shields.io/github/v/release/Arup2003/notchitup?label=download)](https://github.com/Arup2003/notchitup/releases/latest)
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black)
 ![Apple Silicon](https://img.shields.io/badge/Apple%20Silicon-arm64-black)
+[![MIT License](https://img.shields.io/badge/license-MIT-black)](LICENSE)
 
 ---
 
@@ -101,3 +102,7 @@ Notchitup is a SwiftUI and AppKit app built with Swift Package Manager. Now-play
 ## Acknowledgements
 
 - [MediaRemoteAdapter](https://github.com/ungive/mediaremote-adapter) by Jonas van den Berg and contributors, used under the BSD 3-Clause License. See `Vendor/MediaRemoteAdapter/LICENSE`.
+
+## License
+
+Notchitup is released under the [MIT License](LICENSE). The bundled MediaRemoteAdapter keeps its own BSD 3-Clause License.
