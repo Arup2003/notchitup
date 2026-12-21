@@ -34,7 +34,9 @@ struct GlassShelf: View {
         if reduceTransparency {
             shape.fill(Color(nsColor: .windowBackgroundColor))
         } else if #available(macOS 26, *) {
+            // The nonactivating panel should look active on hover without taking keyboard focus.
             Color.clear.glassEffect(.clear, in: shape)
+                .environment(\.appearsActive, true)
         } else {
             shape.fill(.ultraThinMaterial)
         }
